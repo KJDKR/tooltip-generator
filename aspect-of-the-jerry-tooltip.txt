@@ -1,0 +1,8 @@
+&7Damage: &c+1
+
+&6Ability: Parley &e&lRIGHT CLICK
+&7Channel your inner Jerry.
+&8Cooldown: &a5s
+
+&8This item can be reforged!
+&f&lCOMMON SWORD
