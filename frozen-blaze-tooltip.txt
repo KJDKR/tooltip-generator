@@ -1,0 +1,35 @@
+&dAncient Frozen Blaze Chestplate &6✪✪✪✪✪&c➎
+&7Color: &b#A0DAEF
+&7Gear Score: &d867 &8(5000)
+&7Health: &c+157 &e(+60) &9(+7) &8(+1,004.8)
+&7Defense: &a+260 &e(+30) &9(+7) &8(+1,548.8)
+&7True Defense: &f+5 &8(+7.75)
+&7Strength: &c+95 &9(+35) &d(+16) &8(+582.4)
+&7Crit Chance: &9+15% (+15%) &8(+23.25%)
+&7Crit Damage: &9+62% (+50%) &d(+12%) &8(+396.8%)
+&7Intelligence: &b+25 &9(+25) &8(+160)
+&7Health Regen: &c+5 &8(+5.25)
+&7Speed: &f+2.2 &8(+12.8)
+&7Gemstones: &6[&d❁&6] [&8❈&6]
+
+&d&lLegion 5, &6&lGrowth 6, Protection 6
+&6&lRejuvenate 5, True Protection 1
+
+&6Full Set Bonus: Frozen Blazing Aura &7(0/4)
+&7Damages mobs in a &a5 &7block range for
+&a300 &7base damage + &a3% &7of their max
+&c❤ Health &7every second and applies
+&bSlowness 1 &7for &e4 &7seconds.
+
+&7Max &c5,000 &7damage/s
+&7Blaze Rod Collection: &61.2M
+&a&lMAXED OUT!
+
+&9Ancient Bonus
+&7Grants &9+1% Crit Damage &7per
+&cCatacombs &7skill level you have.
+
+&d&kX &d&lMYTHIC DUNGEON CHESTPLATE &d&kX
+&8&m-----------------------------------
+&7Seller: &b[MVP&d+&b] aWDLU47z8
+&7Buy it now: &6290,000,000 coins
